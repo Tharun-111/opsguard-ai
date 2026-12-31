@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opsguard-ai"
+version = "0.4.0"
+description = "Evidence-first incident triage and BGL log classification benchmark"
+requires-python = ">=3.12,<3.14"
+dependencies = ["numpy==2.3.5", "pandas==2.2.3", "scikit-learn==1.8.0", "fastapi==0.141.1", "uvicorn==0.52.1"]
+
+[project.optional-dependencies]
+test = ["httpx==0.28.1"]
+
+[project.scripts]
+opsguard = "opsguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

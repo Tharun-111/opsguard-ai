@@ -1,0 +1,33 @@
+{
+  "source": "fictional_demo",
+  "note": "These are original invented training/demo examples, NOT reproduced BGL records or an observed incident. No predictions or outcomes are supplied.",
+  "events": [
+    {
+      "event_id": "demo-001",
+      "timestamp_utc": "2026-12-29T09:00:00Z",
+      "severity": "INFO",
+      "source": "DEMO",
+      "component": "CHECKOUT",
+      "message": "Synthetic demo: health probe succeeded",
+      "observation": "A fictional successful probe"
+    },
+    {
+      "event_id": "demo-002",
+      "timestamp_utc": "2026-12-29T09:03:30Z",
+      "severity": "WARNING",
+      "source": "DEMO",
+      "component": "CHECKOUT",
+      "message": "Synthetic demo: upstream response latency above threshold",
+      "observation": "A fictional latency warning"
+    },
+    {
+      "event_id": "demo-003",
+      "timestamp_utc": "2026-12-29T09:04:00Z",
+      "severity": "ERROR",
+      "source": "DEMO",
+      "component": "PAYMENT",
+      "message": "Synthetic demo: dependency request timed out",
+      "observation": "A fictional dependency timeout"
+    }
+  ]
+}

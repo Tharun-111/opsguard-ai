@@ -1,0 +1,3 @@
+# Runtime server only. Research benchmark dependencies are in pyproject.toml.
+fastapi==0.141.1
+uvicorn==0.52.1
