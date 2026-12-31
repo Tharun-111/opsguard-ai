@@ -95,3 +95,18 @@
   releasing previous token, a simulated concurrent event rejecting stale
   approval, refresh, mobile viewport, and no page/CSP errors. This is not a
   claim of exhaustive browser/device coverage. Hosted deployment remains pending.
+
+
+## 2026-12-31 — v0.4.0 source release
+
+- Tested source release published at
+  https://github.com/Tharun-111/opsguard-ai/releases/tag/v0.4.0, explicitly
+  marked pre-release/non-production. The release commit contains curated
+  source, tests, docs, aggregate research metrics and fictional examples only.
+- GitHub Actions application and container jobs independently verified success
+  for the release commit: https://github.com/Tharun-111/opsguard-ai/actions/runs/52954874353.
+  This verifies the Docker entry point, non-root runtime and absence of private
+  data in the image, plus the entire application test suite and browser smoke.
+- Added screenshots captured from the actual local dashboard. The existing
+  free hosting workspace is full; do not confuse the source release and local
+  screenshots with a persistent public deployment.

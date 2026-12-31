@@ -1,11 +1,25 @@
 # OpsGuard AI
 
-**Evidence-first incident triage and log analytics — milestone 4 (hardened local dashboard)**
+**Evidence-first incident triage and log analytics — v0.4.0 (tested portfolio prototype)**
 
 OpsGuard AI is a portfolio research project for enterprise-style incident
 detection and investigation. The goal is to bring validated log ingestion,
 an honest alert-classification benchmark and evidence-based human review into
 a React + FastAPI dashboard. The CLI, ML evaluation, bounded fictional-demo backend and React dashboard now work together locally. Live deployment is not yet complete. This is not a production monitoring product.
+
+[![Build and test](https://github.com/Tharun-111/opsguard-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Tharun-111/opsguard-ai/actions/workflows/ci.yml)
+[Download the tested source release v0.4.0](https://github.com/Tharun-111/opsguard-ai/releases/tag/v0.4.0)
+
+**Deployment status:** locally runnable and Docker verified in CI. A persistent
+public full-stack deployment is not available yet; the current free hosting
+workspace is at capacity. Screenshots below are from the actual local app,
+not a hosted service or mockup.
+
+## Dashboard preview
+
+![Local OpsGuard investigation dashboard with fictional events and linked review evidence](docs/screenshots/investigation.png)
+
+![Local OpsGuard historical BGL annotation benchmark showing held-out metrics and the small-sample limitation](docs/screenshots/benchmark.png)
 
 ## Run the integrated dashboard
 
@@ -245,8 +259,11 @@ not production capacity or an SLA.
 
 A single-service [Dockerfile](Dockerfile) builds the React client and runs
 the API as a non-root user without raw data; [CI](.github/workflows/ci.yml)
-defines Python/Node, real browser, load and container smoke checks. Docker/CI
-execution and hosted deployment are still pending.
+defines Python/Node, real browser, load and container smoke checks. Both application and container jobs passed on the
+[release commit's GitHub Actions run](https://github.com/Tharun-111/opsguard-ai/actions/runs/52954874353),
+including remote Chromium end-to-end and bounded local HTTP smoke, container
+startup and health, non-root user and private-data boundary. Persistent hosted
+deployment is still pending.
 
 - [Architecture and acceptance gates](docs/ARCHITECTURE.md)
 - [Deployment and security limits](docs/DEPLOYMENT.md)
