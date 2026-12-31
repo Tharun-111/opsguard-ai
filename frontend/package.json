@@ -1,1 +1,0 @@
-{"name":"opsguard-dashboard","version":"0.4.0","private":true,"type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","test":"node --test tests/*.test.js","test:browser":"node tests/browser-smoke.mjs"},"engines":{"node":">=22 <25"},"dependencies":{"react":"19.3.1","react-dom":"19.3.1"},"devDependencies":{"playwright-core":"1.66.1","vite":"8.4.6"}}

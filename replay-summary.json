@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Inspect seeded events",
+    "accepted": 3,
+    "groups": 2,
+    "duplicates": 0,
+    "review_status": {
+      "pending": 2
+    }
+  },
+  {
+    "title": "Approve draft",
+    "accepted": 3,
+    "groups": 2,
+    "duplicates": 0,
+    "review_status": {
+      "pending": 1,
+      "approved": 1
+    }
+  },
+  {
+    "title": "Add escalation",
+    "accepted": 5,
+    "groups": 2,
+    "duplicates": 0,
+    "review_status": {
+      "pending": 2
+    }
+  },
+  {
+    "title": "Replay the same batch",
+    "accepted": 5,
+    "groups": 2,
+    "duplicates": 2,
+    "review_status": {
+      "pending": 2
+    }
+  },
+  {
+    "title": "Add database pressure",
+    "accepted": 7,
+    "groups": 3,
+    "duplicates": 2,
+    "review_status": {
+      "pending": 3
+    }
+  },
+  {
+    "title": "Reject draft",
+    "accepted": 7,
+    "groups": 3,
+    "duplicates": 2,
+    "review_status": {
+      "pending": 2,
+      "rejected": 1
+    }
+  }
+]
